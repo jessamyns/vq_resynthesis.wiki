@@ -4,7 +4,7 @@
 
 LPC analysis finds a specified number of formant peaks within a sound. Usually the most effective way to do this (I think) is to downsample the sound, then estimate the number of formants you will find (e.g. you expect to find 5 formants up to 5000 Hz). You can then estimate the spectral envelope based on those peaks. Inverse filtering the original sound through the LPC-derived spectral envelope gives you an estimation of the "source" signal, which can then be filtered through other spectral envelopes. 
 
-It seems to me that once you are estimating a high enough order polynomial, you should get a pretty good fit, but maybe there are issues with overfitting. I have not had much success with high-order estimation unless dealing with a very limited sound sample (e.g. a steady-state vowel). 
+It seems to me that once you are estimating a high enough order polynomial, you should get a pretty good fit, but maybe there are issues with overfitting. I have not had much success with high-order estimation (in Praat) unless dealing with a very limited sound sample (e.g. a steady-state vowel); I think the issue is that it's hard to accurately estimate the order of polynomial/number of formants when you have a less constrained frequency range. 
 
 #### LPC in Praat
 
