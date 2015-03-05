@@ -20,7 +20,7 @@ I hadn't looked into this at all, but just did a quick google search and found a
 
 ### Cepstral envelope estimation
 
-In this method, spectral envelope is estimated using MFCCs. I was able to extract the envelope last fall using one of the examples below. Once that's done, it seems like the filtering of the "source" should be no different than as discussed above for LPC, right? 
+In this method, spectral envelope is estimated using MFCCs. I was able to extract the envelope last fall using one of the examples below (in Matlab). Once that's done, it seems like the filtering of the "source" should be no different than as discussed above for LPC, right? 
 
 ### Concretely
 
